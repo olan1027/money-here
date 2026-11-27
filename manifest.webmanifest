@@ -1,0 +1,21 @@
+{
+  "id": "money-here",
+  "name": "面對現實｜個人記帳本",
+  "short_name": "面對現實",
+  "description": "可安裝、離線使用的可愛個人記帳本。",
+  "lang": "zh-Hant",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FFFCF6",
+  "theme_color": "#FFFCF6",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
